@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% block title %}Zahlen raten – Spiel aktiv{% endblock %}
 {% block content %}
 <main class="panel" aria-labelledby="game-title">
 	<h1 id="game-title">Spiel aktiv</h1>
@@ -22,6 +23,10 @@
 
 	<div class="actions">
 		<a class="button-link" href="{{ url_for('new_game') }}">Neues Spiel</a>
+	</div>
+
+	<div class="dev">
+		<label class="dev">{{ session['number_to_guess'] }}</label>
 	</div>
 
 	<section class="highscores" aria-labelledby="score-title">

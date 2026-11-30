@@ -117,6 +117,8 @@ button:hover,
 	border-radius: 8px;
 	padding: 0.75rem 1rem;
 	font-weight: 700;
+	white-space: pre-line;
+
 }
 
 .status {
@@ -176,3 +178,4 @@ th {
 		padding: 1rem;
 	}
 }
+
